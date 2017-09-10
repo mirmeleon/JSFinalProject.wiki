@@ -25,6 +25,8 @@ All 3 roles have different privileges.
 
 **Administrator** - can view all orders, can assign teams, can assign roles, can change orders and can delete orders.
 
+### Validations
 
+We provided front end and back-end protection for our forms. In addition we have verification if the user is logged in and if not we redirect him to log in.
 
 ![Home page](https://github.com/mirmeleon/JSFinalProject/blob/master/img/imgWiki/home.jpg)
